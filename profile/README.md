@@ -6,6 +6,13 @@
 
 > **Constructor for horizontally scalable storages.**
 
+## 🚦Project status
+Active "Work In Progress" - we already validated the concept and are working on a prototype. Goals:
+- [X] First OST prototype
+- [X] libRawStor extensive logic
+- [X] QEMU VM successful start and operation
+- [X] FIO backend implemented
+
 ## 🚀 Our Roadmap
 - [View our roadmap](https://github.com/orgs/rawstor/projects/1)
 
