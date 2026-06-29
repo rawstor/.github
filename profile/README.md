@@ -14,7 +14,7 @@ Active "Work In Progress" - we already validated the concept and are working on 
 - [X] FIO backend implemented
 
 ## 🚀 Our Roadmap
-- [View our roadmap](https://github.com/orgs/rawstor/projects/1)
+- [View our roadmap](https://github.com/orgs/rawstor/projects/3)
 
 ## 🔤 Naming Convention
 (Some terms are borrowed from Lustre; an attentive reader may notice some similarities):
